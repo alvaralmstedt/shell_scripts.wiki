@@ -6,6 +6,7 @@ The two python programs required are availibe here:
 [fasta_analyzer.py](https://github.com/karlsten/summer-course/blob/master/fasta_analyzer.py)
 and here:
 [contig_average_coverage.py](https://github.com/karlsten/misc/blob/master/misc/contig_average_coverage.py)
+which have to be accessable from your $PATH
 
 Usage:
 
