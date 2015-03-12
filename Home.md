@@ -1,0 +1,11 @@
+Welcome to the shell_scripts wiki!
+
+## covgc_plot.sh
+
+The two python programs required are availibe here:
+[fasta_analyzer.py](https://github.com/karlsten/summer-course/blob/master/fasta_analyzer.py)
+and here:
+[contig_average_coverage.py](https://github.com/karlsten/misc/blob/master/misc/contig_average_coverage.py)
+
+Usage:
+    covgc_plot.sh <smrtanalysis job number> <coverage file output prefix>
