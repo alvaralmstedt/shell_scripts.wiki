@@ -8,4 +8,5 @@ and here:
 [contig_average_coverage.py](https://github.com/karlsten/misc/blob/master/misc/contig_average_coverage.py)
 
 Usage:
+
     covgc_plot.sh <smrtanalysis job number> <coverage file output prefix>
